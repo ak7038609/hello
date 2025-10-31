@@ -1,0 +1,105 @@
+.missionsContainer {
+    padding: 1rem 1.5rem 80px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.missionsList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.missionCard {
+    background: rgba(17, 17, 17, 0.7);
+    border: 1px solid var(--accent-cyan-transparent);
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.2s ease;
+}
+
+.missionCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px var(--accent-cyan-transparent);
+}
+
+.missionCard.completed {
+    border-color: var(--accent-green-transparent);
+    opacity: 0.7;
+}
+
+.missionInfo {
+    flex-grow: 1;
+}
+
+.missionTitle {
+    font-size: 1.3rem;
+    color: var(--accent-green);
+    margin: 0 0 0.5rem;
+}
+
+.missionDescription {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.missionRewards {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+}
+
+.reward {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--text-primary);
+    font-size: 1rem;
+}
+
+.reward svg {
+    color: var(--accent-magenta);
+}
+
+.completeButton {
+    background: var(--accent-cyan);
+    color: #111;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.completeButton:hover {
+    background: var(--accent-green);
+}
+
+.completedTag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--accent-green);
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    font-size: 1rem;
+    padding: 0.75rem;
+    border: 1px solid var(--accent-green);
+    border-radius: 5px;
+}

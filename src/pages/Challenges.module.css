@@ -1,0 +1,202 @@
+/* Challenges.module.css */
+
+.challengesContainer {
+  padding: 1rem 1.5rem 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Roboto', sans-serif;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.mainTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 1.5rem;
+  letter-spacing: 1px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  border-bottom: 2px solid #444;
+}
+
+.tabButton {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tabButton:hover {
+  color: #ffffff;
+}
+
+.tabButton.active {
+  color: #4ade80;
+  border-bottom-color: #4ade80;
+}
+
+.challengeSection {
+  margin-bottom: 3rem;
+}
+
+.sectionTitle {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  padding-left: 1rem;
+  border-left: 4px solid #f97316;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.hudCard {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  padding: 1.5rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hudCard:hover {
+  transform: translateY(-5px);
+  border-color: #f97316;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.cardTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.completeButton {
+  background: #f97316;
+  border: none;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.completeButton:hover {
+  background: #fb923c;
+}
+
+.rewardText {
+  font-size: 0.9rem;
+  color: #4ade80;
+  margin: 0 0 1rem;
+}
+
+.progressContainer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.progressBar {
+  flex-grow: 1;
+  height: 10px;
+  background: #333;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background: #f97316;
+  border-radius: 5px;
+  transition: width 0.5s ease;
+}
+
+.progressLabel {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.hudCard.completed {
+  border-color: #4ade80;
+  background: #1a2e1a;
+}
+
+.completedText {
+  color: #4ade80;
+  font-weight: 600;
+  text-align: center;
+  font-size: 1rem;
+}
+
+/* P2P Section */
+.p2pSection {
+  text-align: center;
+  padding: 2rem;
+  background: #1e1e1e;
+  border-radius: 12px;
+}
+
+.p2pHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.createChallengeBtn {
+  background: #4ade80;
+  color: #111;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.createChallengeBtn:hover {
+  box-shadow: 0 0 20px rgba(74, 222, 128, 0.5);
+  transform: translateY(-2px);
+}
+
+.comingSoon {
+  font-size: 1.2rem;
+  color: #aaa;
+}

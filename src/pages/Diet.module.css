@@ -1,0 +1,124 @@
+/* Diet.module.css */
+
+.dietContainer {
+  padding: 1rem 1.5rem 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.mainTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  color: var(--accent-cyan);
+  text-shadow: 0 0 8px var(--accent-cyan);
+}
+
+.hudCard {
+  background: rgba(17,17,17,0.7);
+  border: 1px solid var(--accent-cyan-transparent);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.dailyTotals {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+}
+
+.totalItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.totalValue {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.totalLabel {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.totalIcon {
+    font-size: 1.5rem;
+    color: var(--accent-green);
+}
+
+.mealsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.mealCard {
+  background: rgba(10,10,10,0.5);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid var(--accent-cyan-transparent);
+}
+
+.mealHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1rem;
+}
+
+.mealName {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  color: var(--accent-magenta);
+  margin: 0;
+}
+
+.mealCalories {
+  font-size: 1rem;
+  color: var(--accent-magenta);
+  font-weight: 700;
+}
+
+.mealItems {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+  color: var(--text-secondary);
+}
+
+.mealItems li {
+  padding: 0.25rem 0;
+}
+
+.addButton {
+  background: transparent;
+  border: 1px solid var(--accent-green);
+  color: var(--accent-green);
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.addButton:hover {
+  background: var(--accent-green);
+  color: #111;
+  box-shadow: 0 0 10px var(--accent-green);
+}

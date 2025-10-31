@@ -1,0 +1,166 @@
+/* Home.module.css */
+
+.dashboardContainer {
+  padding: 1rem 1.5rem 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.header {
+  background: rgba(17,17,17,0.7);
+  border: 1px solid var(--accent-cyan-transparent);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.profileHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.profileIcon {
+    font-size: 2.5rem;
+    color: var(--accent-cyan);
+}
+
+.title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8rem;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0.25rem 0 0;
+}
+
+.levelProgress {
+    width: 100%;
+}
+
+.levelInfo {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.progressBar {
+  height: 10px;
+  background: rgba(0, 255, 255, 0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.xpBarFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-green), var(--accent-cyan));
+    border-radius: 5px;
+}
+
+/* General Card Styles */
+.hudCard {
+  background: rgba(17, 17, 17, 0.7);
+  border: 1px solid var(--accent-cyan-transparent);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.cardTitle {
+  font-size: 1.2rem;
+  color: var(--accent-green);
+  text-transform: uppercase;
+  margin: 0 0 1.5rem;
+}
+
+/* Stats Grid */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(10,10,10,0.5);
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.statIconWrapper {
+    font-size: 1.8rem;
+    color: var(--accent-magenta);
+    background: rgba(255, 0, 255, 0.1);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.statUnit {
+  font-size: 0.8rem; 
+  color: var(--text-secondary);
+}
+
+.statLabel {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+/* Mission Control */
+.missionGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.missionButton {
+    background: transparent;
+    border: 1px solid var(--accent-cyan);
+    color: var(--accent-cyan);
+    padding: 1rem;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.missionButton:hover {
+    background: var(--accent-cyan);
+    color: #111;
+    box-shadow: 0 0 15px var(--accent-cyan);
+    transform: translateY(-3px);
+}
+
+.missionButton svg {
+    font-size: 1.8rem;
+}

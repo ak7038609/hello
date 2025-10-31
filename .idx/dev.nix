@@ -2,10 +2,10 @@
 # see: https://developers.google.com/idx/guides/customize-idx-env
 { pkgs, ... }: {
   # Which nixpkgs channel to use.
-  channel = "stable-24.05"; # or "unstable"
+  channel = "stable-24.05";
   # Use https://search.nixos.org/packages to find packages
   packages = [
-    pkgs.nodejs_20
+    pkgs.nodejs_22
   ];
   # Sets environment variables in the workspace
   env = {};
@@ -23,15 +23,23 @@
         default.openFiles = [ "src/App.tsx" "src/App.ts" "src/App.jsx" "src/App.js" ];
       };
       # To run something each time the workspace is (re)started, use the `onStart` hook
+      onStart = {
+        # Start the backend server in the background. It will run on its default port (e.g., 3001, 8080)
+        # and the frontend can connect to it. Using '&' ensures the command doesn't block startup.
+        start-backend = "node server/server.js &";
+      };
     };
     # Enable previews and customize configuration
     previews = {
       enable = true;
       previews = {
+        # The 'web' preview is the primary application, running on the assigned $PORT.
         web = {
           command = ["npm" "run" "dev" "--" "--port" "$PORT" "--host" "0.0.0.0"];
           manager = "web";
         };
+        # The original 'backend' preview has been removed here 
+        # because the server is now started in the 'onStart' hook above.
       };
     };
   };
